@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — SmileyCreative</title>
+  <meta name="description" content="That page took a coffee break." />
+  <meta name="theme-color" content="#F4EFE6" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,0..100,0..1;1,9..144,400..900,0..100,0..1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #F4EFE6;
+      --ink: #1A1410;
+      --ink-soft: #4A3C33;
+      --vermillion: #E54B1F;
+      --vermillion-deep: #C03B14;
+      --font-display: 'Fraunces', 'Times New Roman', serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    body {
+      background:
+        radial-gradient(at 15% 0%, rgba(245, 194, 75, 0.08) 0%, transparent 40%),
+        radial-gradient(at 85% 100%, rgba(229, 75, 31, 0.05) 0%, transparent 40%),
+        var(--cream);
+      color: var(--ink);
+      font-family: var(--font-body);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      text-align: center;
+    }
+    a { color: inherit; }
+    .arc { width: clamp(140px, 20vw, 240px); color: var(--vermillion); margin-bottom: 2rem; transform: rotate(180deg); animation: drawArc 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards; }
+    .arc svg { width: 100%; height: auto; overflow: visible; }
+    .arc path { stroke-dasharray: 220; stroke-dashoffset: 220; }
+    @keyframes drawArc { to { stroke-dashoffset: 0; } }
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--vermillion);
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 1;
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.25rem;
+      max-width: 18ch;
+    }
+    p {
+      font-size: clamp(1rem, 1.4vw, 1.125rem);
+      line-height: 1.5;
+      color: var(--ink-soft);
+      max-width: 44ch;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 1rem 1.75rem;
+      background: var(--vermillion);
+      color: var(--cream);
+      font-weight: 500;
+      font-size: 0.9375rem;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: background 0.3s, transform 0.3s;
+    }
+    .btn:hover { background: var(--vermillion-deep); transform: translateY(-2px); }
+    .home-link {
+      margin-top: 2rem;
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      letter-spacing: 0.06em;
+      color: var(--ink-soft);
+    }
+    .home-link a {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-thickness: 1px;
+    }
+    .home-link a:hover { color: var(--vermillion); }
+  </style>
+</head>
+<body>
+  <div class="arc" aria-hidden="true">
+    <svg viewBox="0 0 100 60"><path d="M 12 14 Q 50 78 88 14" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/></svg>
+  </div>
+  <p class="kicker">404 &middot; Not Found</p>
+  <h1>That URL doesn't<br>lead anywhere.</h1>
+  <p>The page you're looking for has moved or never existed. Try the home page, or get in touch and we'll point you in the right direction.</p>
+  <a href="/" class="btn">Back to home &rarr;</a>
+  <p class="home-link">Or email <a href="mailto:hello@smileycreative.io">hello@smileycreative.io</a> &mdash; we respond within one business day.</p>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 80" role="img" aria-label="SmileyCreative">
+  <title>SmileyCreative</title>
+  <!-- Smile arc mark -->
+  <g transform="translate(0, 14)">
+    <path d="M 8 14 Q 36 56 64 14"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="9"
+          stroke-linecap="round"/>
+  </g>
+  <!-- Wordmark (relies on Fraunces being available; falls back to system serif) -->
+  <text x="92" y="56"
+        font-family="'Fraunces', 'Times New Roman', serif"
+        font-size="56"
+        font-weight="600"
+        font-variation-settings="'SOFT' 100, 'WONK' 1"
+        letter-spacing="-1.5"
+        fill="currentColor">smileycreative</text>
+</svg>

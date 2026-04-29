@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="bg-glow-1" cx="15%" cy="0%" r="60%">
+      <stop offset="0%" stop-color="#F5C24B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F5C24B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bg-glow-2" cx="85%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#E54B1F" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E54B1F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Cream background -->
+  <rect width="1200" height="630" fill="#F4EFE6"/>
+  <rect width="1200" height="630" fill="url(#bg-glow-1)"/>
+  <rect width="1200" height="630" fill="url(#bg-glow-2)"/>
+
+  <!-- Eyebrow / kicker -->
+  <g transform="translate(80, 96)">
+    <circle cx="6" cy="-3" r="6" fill="#E54B1F"/>
+    <text x="22" y="2"
+          font-family="'JetBrains Mono', 'SF Mono', Menlo, monospace"
+          font-size="18"
+          font-weight="500"
+          letter-spacing="1.6"
+          fill="#4A3C33">INDEPENDENT DIGITAL STUDIO  ·  MCKINNEY, TX, USA  ·  ENGINEER-LED</text>
+  </g>
+
+  <!-- Main wordmark / headline -->
+  <g transform="translate(80, 240)">
+    <text x="0" y="0"
+          font-family="'Fraunces', 'Times New Roman', serif"
+          font-size="124"
+          font-weight="600"
+          letter-spacing="-3"
+          fill="#1A1410">smileycreative</text>
+  </g>
+
+  <!-- Sub headline -->
+  <g transform="translate(80, 332)">
+    <text x="0" y="0"
+          font-family="'Fraunces', 'Times New Roman', serif"
+          font-size="44"
+          font-style="italic"
+          font-weight="500"
+          letter-spacing="-1"
+          fill="#E54B1F">Makers of Milely.</text>
+  </g>
+
+  <!-- Bottom row: tagline + arc mark -->
+  <g transform="translate(80, 530)">
+    <text x="0" y="0"
+          font-family="'Inter', system-ui, sans-serif"
+          font-size="22"
+          font-weight="500"
+          letter-spacing="0"
+          fill="#1A1410">Experienced operators building digital products we use ourselves.</text>
+  </g>
+
+  <!-- Big smile arc mark, right side -->
+  <g transform="translate(820, 380)">
+    <path d="M 20 30 Q 150 220 280 30"
+          fill="none"
+          stroke="#E54B1F"
+          stroke-width="32"
+          stroke-linecap="round"/>
+  </g>
+
+  <!-- Domain corner -->
+  <g transform="translate(80, 588)">
+    <text x="0" y="0"
+          font-family="'JetBrains Mono', monospace"
+          font-size="16"
+          font-weight="500"
+          letter-spacing="1.2"
+          fill="#4A3C33">SMILEYCREATIVE.IO</text>
+  </g>
+</svg>
