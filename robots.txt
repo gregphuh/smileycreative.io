@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Disallow: /brand/
+Disallow: /_headers
+Disallow: /CNAME
+Disallow: /README.md
+Disallow: /.gitignore
+
+Sitemap: https://smileycreative.io/sitemap.xml

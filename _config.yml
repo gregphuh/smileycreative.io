@@ -1,0 +1,21 @@
+# Jekyll config for GitHub Pages
+# Excludes internal/dev files from the public deploy.
+
+exclude:
+  - README.md
+  - brand/
+  - _headers
+  - .gitignore
+  - .gitattributes
+  - LICENSE
+  - "*.log"
+  - .DS_Store
+  - node_modules/
+  - vendor/
+
+# Force-include dotfile directories that Jekyll would otherwise skip.
+# (The .well-known directory is needed for security.txt and similar standards.)
+include:
+  - .well-known
+
+# We don't use Liquid templating; HTML files without front matter pass through unchanged.
